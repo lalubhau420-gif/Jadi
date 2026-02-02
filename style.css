@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.card {
+  background: white;
+  padding: 40px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  animation: popIn 1s ease;
+}
+
+h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 42px;
+  color: #ff4d6d;
+}
+
+p {
+  font-size: 18px;
+  color: #555;
+}
+
+.buttons {
+  margin-top: 30px;
+}
+
+button {
+  border: none;
+  padding: 15px 30px;
+  font-size: 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.yes {
+  background: #ff4d6d;
+  color: white;
+}
+
+.yes:hover {
+  transform: scale(1.1);
+}
+
+.no {
+  background: #eee;
+  position: relative;
+}
+
+@keyframes popIn {
+  from {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Floating hearts */
+.hearts::before,
+.hearts::after {
+  content: "❤️ 💖 💕 💘 💗";
+  position: absolute;
+  animation: float 10s linear infinite;
+  font-size: 30px;
+  opacity: 0.3;
+}
+
+.hearts::after {
+  animation-duration: 14s;
+}
+
+@keyframes float {
+  from {
+    transform: translateY(100vh);
+  }
+  to {
+    transform: translateY(-100vh);
+  }
+}
+
